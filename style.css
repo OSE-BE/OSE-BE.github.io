@@ -98,3 +98,31 @@ img { max-width: 100%; }
   .container, main { width: min(100% - 20px, 1000px); margin: 16px auto 28px; }
   .content, main > section, main > .content { padding: 17px; }
 }
+
+/* =================================
+   STYLES SPECIFIQUES PAGE DRONE
+   ================================= */
+/* page11.html */
+.page-drone .image-placeholder {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.page-drone .image-placeholder img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 650px;
+    margin: 0 auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.page-drone .caption {
+    text-align: center;
+    font-size: 0.9em;
+    font-style: italic;
+    color: #777;
+    margin-top: 8px;
+}
